@@ -1,0 +1,53 @@
+/* Global Styles for The Momo Makers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-cream text-brand-brown font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  /* Reusable section title style */
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-heading font-extrabold text-brand-brown;
+  }
+  
+  .section-subtitle {
+    @apply text-base md:text-lg text-brand-brown/70 font-body mt-3 max-w-xl mx-auto;
+  }
+
+  /* CTA Button */
+  .btn-primary {
+    @apply inline-block bg-brand-red text-white font-heading font-bold
+           px-8 py-3.5 rounded-full shadow-lg
+           hover:bg-brand-orange transition-all duration-300
+           hover:scale-105 hover:shadow-xl active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply inline-block border-2 border-brand-cream text-brand-cream font-heading font-bold
+           px-8 py-3.5 rounded-full
+           hover:bg-brand-cream hover:text-brand-brown transition-all duration-300
+           hover:scale-105 active:scale-95;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #FFF8F0; }
+::-webkit-scrollbar-thumb { background: #E63946; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #F4722B; }
+
+/* Smooth image loading */
+img { transition: opacity 0.3s ease; }
